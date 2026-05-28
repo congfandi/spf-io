@@ -1,0 +1,34 @@
+{
+  "currency": "USD",
+  "currency_symbol": "$",
+  "base_rate_per_hour_per_language": 25.00,
+  "recurrence_options": [
+    {
+      "id": "one-time",
+      "label": "One-Time Event",
+      "description": "Pay once for a single event",
+      "multiplier": 1
+    },
+    {
+      "id": "monthly",
+      "label": "Monthly",
+      "description": "Recurring ~4 sessions per month",
+      "multiplier": 4
+    },
+    {
+      "id": "yearly",
+      "label": "Yearly",
+      "description": "Recurring ~4 sessions per month × 12 months",
+      "multiplier": 48
+    }
+  ],
+  "input_limits": {
+    "min_hours": 1,
+    "max_hours": 24,
+    "min_languages": 1,
+    "max_languages": 50
+  },
+  "disclaimer": "This is an estimate. Final pricing may vary based on your specific needs.",
+  "cta_label": "Request a Quote",
+  "cta_url": "https://www.spf.io/request-a-quote/"
+}
